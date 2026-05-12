@@ -1,0 +1,908 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    /* background-color: black; */
+
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+
+}
+
+body {
+    background-color: black;
+}
+
+nav {
+    height: 40px;
+    display: flex;
+    padding: 0px 25px;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid red; */
+}
+.logo:hover{
+    background-color: grey;
+}
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a1:hover{
+    background-color: grey;
+}
+
+.nav-links a2:hover{
+    background-color: grey;
+}
+
+.nav-links a3:hover{
+    background-color: grey;
+}
+
+.nav-links a1:hover{
+    background-color: grey;
+}
+
+.social-links a1:hover{
+    background-color: grey;
+}
+
+.social-links a2:hover{
+    background-color: grey;
+}
+
+.social-links a3:hover{
+    background-color: grey;
+}
+
+
+.nav-links a {
+    text-decoration: none;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+.main {
+    display: flex;
+}
+
+.main .left {
+    width: 50%;
+    height: 600px;
+    /* border: 1px solid white; */
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    align-items: start;
+    /* border-bottom: ; */
+}
+
+.main .left h3 {
+    font-size: 20px;
+}
+
+.main .left h1 {
+    font-size: 70px;
+}
+
+
+.main .left span {
+    color: orangered;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.main .left p {
+    width: 80%;
+    font-size: 15px;
+    padding-left: 30ox;
+
+}
+
+.main .left .but {
+    display: flex;
+    gap: 50px;
+    padding: 50px;
+    
+}
+
+.main .left .but button {
+    padding: 20px 40px;
+    border-radius: 10px;
+    background-color: (224, 20, 255);
+    border-radius: 20px;
+    background-color: black;
+
+}
+
+.main .left .but button:hover{
+    background-color: red;
+}
+
+.main .left .rating {
+    display: flex;
+    gap: 100px;
+    padding: 50px;
+    justify-content: space-between;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+
+
+.main .right {
+    width: 50%;
+    height: 600px;
+    /* border: 1px solid gold; */
+
+}
+
+.main .right .img {
+    height: 20px;
+    width: 300px;
+}
+
+.img {
+    position: relative;
+    padding-left: 40%;
+    padding-top: 10%;
+    justify-content: center;
+    align-items: center;
+}
+
+.main .right span {
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 1000%;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.second-page {
+    height: 665px;
+    /* border: 5px solid aquamarine; */
+    margin-top: 80px;
+}
+
+.second-page h1 span {
+    color: gold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.second-page h1 {
+    font-size: 50px;
+    text-align: center;
+    justify-content: center;
+    color: tomato;
+}
+
+
+.second-page p {
+    font-size: 15px;
+    text-align: center;
+    color: burlywood;
+}
+
+.second-page .all-cards {
+    margin-top: 57px;
+    height: 80%;
+    /* border: pink 3px solid; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+}
+
+.second-page .all-cards .card-box {
+    height: 450px;
+    width: 400px;
+    /* border: blue 2px solid; */
+    background-image: url('https://i1-e.pinimg.com/1200x/09/1e/c9/091ec9b5c35c6db699e27d7816648cac.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 20%;
+    padding: 10px 50px;
+}
+
+.second-page .all-cards .card-box{
+    transition: 0.4s ease;
+}
+
+.second-page .all-cards .card-box:hover{
+    transform: translateY(-10px);
+}
+
+.second-page .all-cards .card-box2 {
+    height: 450px;
+    width: 400px;
+    /* border: blue 2px solid; */
+    background-image: url('https://i1-e.pinimg.com/1200x/f1/64/df/f164dfe4ec8fe6de2e29ed6872d2b617.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 20%;
+    padding: 10px 50px;
+}
+
+.second-page .all-cards .card-box2{
+    transition: 0.4s ease;
+}
+
+.second-page .all-cards .card-box2:hover{
+    transform: translateY(-10px);
+}
+
+.second-page .all-cards .card-box3 {
+    height: 450px;
+    width: 400px;
+    /* border: blue 2px solid; */
+    background-image: url('https://i1-e.pinimg.com/736x/62/17/be/6217be714c7b2c9612e37ff04a402d10.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 20%;
+    padding: 10px 50px;
+}
+
+.second-page .all-cards .card-box3{
+    transition: 0.4s ease;
+}
+
+.second-page .all-cards .card-box3:hover{
+    transform: translateY(-10px);
+}
+
+.second-page .all-cards .card-box .middle {
+    margin-top: 100px;
+    text-align: center;
+
+}
+
+.second-page .all-cards .card-box .middle h1 {
+    color: orangered;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-top: 35%;
+    margin-left: 5%;
+    justify-content: center;
+    align-items: center;
+}
+
+.second-page .all-cards .card-box2 .middle h1 {
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-top: 35%;
+    margin-left: 55%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.second-page .all-cards .card-box3 .middle h1 {
+    color: gold;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-top: 35%;
+    margin-left: 5%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.second-page .all-cards .card-box .middle p {
+    color:  orangered;
+    font-weight: 1000px;
+    margin-left: 0%;
+    margin-bottom: 20%;
+}
+
+
+.second-page .all-cards .card-box2 .middle p {
+    color: white;
+    font-weight: 1000px;
+    margin-left: 30%;
+    margin-bottom: 20%;
+}
+
+
+.second-page .all-cards .card-box3 .middle p {
+    color: gold;
+    font-weight: 1000px;
+    margin-left: 0%;
+    margin-bottom: 20%;
+}
+
+
+.second-page .all-cards .card-box .price h3{
+    color: gold;
+    font-style: oblique;
+    align-items: start;
+}
+
+.second-page .all-cards .card-box2 .price h3{
+    color: gold;
+    font-style: oblique;
+    align-items: start;
+}
+
+.second-page .all-cards .card-box3 .price h3{
+    color: gold;
+    font-style: oblique;
+    align-items: start;
+}
+
+.price{
+    font-size: 20px;
+    justify-content: space-between;
+    align-items: bottom;
+}
+
+.second-page .all-cards .card-box .text h3{
+    background-color: black;
+    border-radius: 40%;
+    width: 70%;
+}
+
+.second-page .all-cards .card-box2 .text h3{
+    background-color: black;
+    border-radius: 40%;
+    width: 70%;
+}
+
+.second-page .all-cards .card-box3 .text h3{
+    background-color: transparent;
+    border-radius: 40%;
+    width: 70%;
+}
+
+.likes{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    margin-top: -10%;
+}
+
+
+
+
+
+
+
+
+.third-page {
+    height: 665px;
+    /* border: 5px solid aquamarine; */
+    margin-top: 80px;
+}
+
+.third-page h1 {
+    font-size: 50px;
+    text-align: center;
+    justify-content: center;
+    color: tomato;
+}
+
+.third-page h1 span {
+    color: gold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.third-page p {
+    font-size: 15px;
+    text-align: center;
+    color: burlywood;
+}
+.third-page .but{
+    display: flex;
+    justify-content: space-evenly;
+    font-weight: 600;
+    margin-top: 2%;
+}
+
+.third-page .but button:hover{
+    background-color: red;
+}
+
+.third-page .but button{
+    background-color: black;
+    width: 8%;
+    border-radius: 70px;
+    color:white;
+}
+
+.third-page .all-cards {
+    margin-top: 57px;
+    height: 80%;
+    /* border: pink 3px solid; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+}
+
+.third-page .all-cards .card-box {
+    height: 450px;
+    width: 400px;
+    /* border: blue 2px solid; */
+    background-image: url('https://i.pinimg.com/736x/e2/06/c9/e206c9f51e33f627b38cb56b30260bc5.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20%;
+    padding: 10px 50px;
+}
+
+.third-page .all-cards .card-box{
+    transition: 0.4s ease;
+}
+
+.third-page .all-cards .card-box:hover{
+    transform: translateY(-10px);
+}
+
+.third-page .all-cards .card-box h2{
+    color: black;
+    background-color: antiquewhite;
+    width: 60px;
+    border-radius: 50px;
+}
+
+.third-page .all-cards .card-box h3{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+   margin-top: -5%;
+}
+
+.third-page .all-cards .card-box .text{
+    font-size: 40px;
+    margin-top: 70%;
+    font-weight: bolder;
+    color: black;
+}
+
+.third-page .all-cards .card-box .text p{
+    color: #000;
+}
+
+.third-page .all-cards .card-box .text .price{
+    align-items: start;
+    justify-content: space-between;
+    align-items: bottom;
+}
+
+.price{
+    font-size: 20px;
+    color: green;
+    font-style: oblique;
+    font-size: 30px;
+    margin-top: 50px;
+    font-weight: 400px;
+}
+
+.third-page .all-cards .card-box2 {
+    height: 450px;
+    width: 400px;
+    /* border: blue 2px solid; */
+    background-image: url('https://i.pinimg.com/736x/93/3d/0f/933d0f684cb2153dd99968b5b8a4648b.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20%;
+    padding: 10px 50px;
+}
+
+.third-page .all-cards .card-box2{
+    transition: 0.4s ease;
+}
+
+.third-page .all-cards .card-box2:hover{
+    transform: translateY(-10px);
+}
+
+.third-page .all-cards .card-box3 {
+    height: 450px;
+    width: 400px;
+    /* border: blue 2px solid; */
+    background-image: url('https://i.pinimg.com/736x/c8/11/fe/c811fec6803ed60aa1a0a3cd80b709b5.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20%;
+    padding: 10px 50px;
+}
+
+.third-page .all-cards .card-box3{
+    transition: 0.4s ease;
+}
+
+.third-page .all-cards .card-box3:hover{
+    transform: translateY(-10px);
+}
+
+.third-page .all-cards .card-box2 h2{
+    color: black;
+    background-color: antiquewhite;
+    width: 60px;
+    border-radius: 50px;
+}
+
+.third-page .all-cards .card-box3 h2{
+    color: black;
+    background-color: antiquewhite;
+    width: 60px;
+    border-radius: 50px;
+}
+
+.third-page .all-cards .card-box2 h3{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+   margin-top: -5%;
+}
+
+.third-page .all-cards .card-box3 h3{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+   margin-top: -5%;
+}
+
+.third-page .all-cards .card-box2 .text{
+    font-size: 40px;
+    margin-top: 70%;
+    margin-left: 10%;
+    font-weight: bolder;
+    color: gray;
+}
+
+.third-page .all-cards .card-box2 .text p{
+    color: gray;
+}
+
+.third-page .all-cards .card-box3 .text{
+    font-size: 40px;
+    margin-top: 70%;
+    font-weight: bolder;
+    color: pink;
+}
+
+.third-page .all-cards .card-box3 .text p{
+    color: pink;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.forth-page{
+      height: 685px;
+    /* border: 5px solid aquamarine; */
+    margin-top: 80px;
+}
+
+.forth-page h4 ul{
+    color: goldenrod;
+    font-size: x-large;
+}
+
+.forth-page h1{
+    font-size: 100px;
+}
+
+.forth-page h2{
+    color: gold;
+    font-size: 70px;
+    font-style: italic;
+}
+
+.forth-page P{
+    color: whitesmoke;
+    font-size: 20px;
+}
+
+.forth-page button{
+    height: 50px;
+    width: 200px;
+    font-weight: bolder;
+    border-style: double;
+    color: #000;
+    background-color: aquamarine;
+    clip-path: polygon(
+        0% 20%,
+        8% 0%,
+        92% 0%,
+        100% 20%,
+        100% 80%,
+        92% 100%,
+        8% 100%,
+        0% 80%
+    
+    );
+    margin-left: 150px;
+    margin-top: 50px;
+}
+
+.forth-page .left{
+    padding: 60px;
+}
+.forth-page .left button:hover{
+    background-color: burlywood;
+}
+
+.forth-page .left2{
+    display: flex;
+    gap: 20px;              
+    justify-content: center;
+    align-items: center;
+    margin-left: 50%;
+    margin-top: -30%;
+}
+    
+.forth-page .left2 .card-box1{
+    height: 180px;
+    width: 150px;
+    border-radius: 20px;
+    padding: 35px;
+    /* background-image: url('https://i.pinimg.com/736x/9e/a4/a2/9ea4a2da3e7e0ce28f2f9d023b94cc42.jpg');
+    background-size: cover; */
+    background-position: center;
+    border: 0.5px solid white;
+  
+}
+
+.forth-page .left2 .card-box1{
+    transition: 0.4s ease;
+}
+
+.forth-page .left2 .card-box1:hover{
+    transform: translateY(-10px);
+}
+
+.forth-page .left2 h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-style: normal;
+    color: red;
+    
+}
+
+.forth-page .left2 p{
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.fifth-page{
+      height: 685px;
+    /* border: 5px solid aquamarine; */
+    margin-top: 80px;
+}
+
+.fifth-page h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+}
+
+.fifth-page span{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: goldenrod;
+    font-style: oblique;
+}
+
+.fifth-page p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fifth-page .button-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    padding: 10px;
+    
+}
+
+.button-container button {
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+}
+
+.button-container button:not(:last-child) {
+  border-right: none;
+}
+
+.btn-one {
+    background-color: brown; 
+    height: 50px;
+    width: 300px;
+    font-size: 20px;
+    border-radius: 20px;
+
+}
+.btn-two { 
+    background-color:goldenrod; color: white; 
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    border-radius: 20px;
+}
+
+.btn-one:hover{
+    background-color: goldenrod;
+}
+
+.btn-two:hover{
+    background-color: brown;
+}
+
+.fifth-page .left{
+    padding: 30px;
+    margin-top: 50px;
+}
+.fifth-page .left h2{
+    font-size: 40px;
+}
+
+.fifth-page .left h5{
+    font-size: 20px;
+}
+
+.fifth-page .left .all-box{
+    display: flex;
+    gap: 10px;
+}
+.fifth-page .left .box1{
+    height: 50px;
+    width: 50px;
+    border-radius: 20px;
+    /* padding: 50px; */
+    background-image: url('https://i.pinimg.com/1200x/64/ce/31/64ce31fc4b29dbcc47fd05f25362cce1.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 0.5px solid white;
+}
+
+.fifth-page .left .box1{
+    transition: 0.4s ease;
+}
+
+.fifth-page .left .box1:hover{
+    transform: translateY(-10px);
+}
+
+.fifth-page .left .box2{
+    height: 50px;
+    width: 50px;
+    border-radius: 20px;
+    /* padding: 50px; */
+    background-image: url('https://i.pinimg.com/1200x/12/b5/8c/12b58cd87ee32cb24895b7fc2c349693.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 0.5px solid white;
+}
+
+.fifth-page .left .box2{
+    transition: 0.4s ease;
+}
+
+.fifth-page .left .box2:hover{
+    transform: translateY(-10px);
+}
+
+.fifth-page .left .box3{
+    height: 50px;
+    width: 50px;
+    border-radius: 20px;
+    /* padding: 50px; */
+    background-image: url('https://i.pinimg.com/736x/66/b5/87/66b587f0b94829669a6f70d0fa3dffb2.jpg');
+    background-size: cover;
+    background-position: center;
+    /* border: 0.5px solid white; */
+}
+
+.fifth-page .left .box3{
+    transition: 0.4s ease;
+}
+
+.fifth-page .left .box3:hover{
+    transform: translateY(-10px);
+}
+
+.fifth-page .left .box4{
+    height: 50px;
+    width: 50px;
+    border-radius: 20px;
+    /* padding: 50px; */
+    background-image: url('https://i.pinimg.com/1200x/f3/61/45/f361453d6fd157118f70d61f36b1d7ae.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 0.5px solid white;
+}
+
+.fifth-page .left .box4{
+    transition: 0.4s ease;
+}
+
+.fifth-page .left .box4:hover{
+    transform: translateY(-10px);
+}
+
+.fifth-page .left2{
+    margin-left:500px;
+    margin-top: -200px;
+}
+
+.fifth-page .left2 h4{
+    color: goldenrod;
+}
+
+.fifth-page .left3{
+    margin-left:800px;
+    margin-top: -250px;
+}
+
+.fifth-page .left3 h4{
+    color: goldenrod;
+}
+
+.fifth-page .left4{
+    margin-left:1100px;
+    margin-top: -250px;
+}
+
+.fifth-page .left4 h4{
+    color: goldenrod;
+}
